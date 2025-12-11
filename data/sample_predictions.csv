@@ -1,0 +1,4 @@
+patient_id,slide_id,predicted_phenotype,risk_score,tme_pattern
+P001,S001,Immune-inflamed,0.82,High CD8+ infiltration
+P002,S002,Immune-excluded,0.41,Peritumoral immune ring
+P003,S003,Immune-desert,0.23,Low lymphocyte density
